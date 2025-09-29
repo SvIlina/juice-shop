@@ -27,7 +27,8 @@
     "views/**/*.ts",
     "views/**/*.js",
     "rsn/**/*.ts",
-    "*.ts"
+    "*.ts",
+    "e2e/**/*.ts"
   ],
   "exclude": [
     "node_modules",
